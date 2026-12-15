@@ -1,0 +1,18 @@
+[package]
+name = "ara710"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 710 Migrador de Framework — upgrades em passos seguros, local e privado, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara710"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara710"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
