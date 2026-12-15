@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="28" fill="#dceef5"/>
+  <rect y="132" width="192" height="60" fill="#2e7fa8"/>
+  <path d="M8 152 q14 -8 28 0 q14 8 28 0 q14 -8 28 0 q14 8 28 0 q14 -8 28 0 q14 8 28 0" fill="none" stroke="#bfe3f2" stroke-width="4"/>
+  <path d="M8 172 q14 -8 28 0 q14 8 28 0 q14 -8 28 0 q14 8 28 0 q14 -8 28 0 q14 8 28 0" fill="none" stroke="#7fc4de" stroke-width="4"/>
+  <rect x="0" y="96" width="34" height="40" fill="#7d9b6a"/>
+  <rect x="158" y="96" width="34" height="40" fill="#7d9b6a"/>
+  <g stroke="#6d7c84" stroke-width="5">
+    <line x1="52" y1="66" x2="52" y2="140"/>
+    <line x1="96" y1="66" x2="96" y2="140"/>
+    <line x1="140" y1="66" x2="140" y2="140"/>
+    <line x1="34" y1="118" x2="158" y2="118"/>
+    <line x1="52" y1="118" x2="96" y2="84"/>
+    <line x1="96" y1="118" x2="140" y2="84"/>
+  </g>
+  <g>
+    <rect x="36" y="60" width="38" height="14" rx="3" fill="#b98d57" stroke="#6e5230" stroke-width="2"/>
+    <rect x="78" y="60" width="38" height="14" rx="3" fill="#b98d57" stroke="#6e5230" stroke-width="2"/>
+    <rect x="120" y="60" width="38" height="14" rx="3" fill="#8fae7c" stroke="#5d7a4e" stroke-width="2"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <circle cx="55" cy="46" r="11" fill="#173f52"/><text x="55" y="51">1</text>
+    <circle cx="97" cy="46" r="11" fill="#173f52"/><text x="97" y="51">2</text>
+    <circle cx="139" cy="46" r="11" fill="#c8552e"/><text x="139" y="51">3</text>
+  </g>
+</svg>

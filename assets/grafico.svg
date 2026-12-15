@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#eaf3f7"/>
+<rect y="368" width="820" height="92" fill="#2e7fa8"/>
+<path d="M20 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M50 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<path d="M104 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M134 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<path d="M188 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M218 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<path d="M272 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M302 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<path d="M356 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M386 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<path d="M440 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M470 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<path d="M524 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M554 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<path d="M608 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M638 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<path d="M692 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M722 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<path d="M776 392 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#bfe3f2" stroke-width="3"/>
+<path d="M806 424 q21 -10 42 0 q21 10 42 0" fill="none" stroke="#7fc4de" stroke-width="3"/>
+<text x="40" y="52" font-family="Georgia,serif" font-size="27" fill="#173f52">Travessia React 17.0.2 → 19.1.0</text>
+<text x="40" y="80" font-family="Georgia,serif" font-size="15" fill="#40657a">3 prancha(s) · risco máximo 3/5 · esforço estimado 24 h · projeto loja-da-esquina</text>
+<rect x="40" y="98" width="16" height="12" fill="#c8552e"/>
+<text x="62" y="109" font-family="Georgia,serif" font-size="13" fill="#173f52">risco (1–5)</text>
+<rect x="170" y="98" width="16" height="12" fill="#8a6b3f"/>
+<text x="192" y="109" font-family="Georgia,serif" font-size="13" fill="#173f52">esforço estimado (h)</text>
+<text x="40" y="156" font-family="Georgia,serif" font-size="15" fill="#173f52">Prancha 1 · 17.0.2→18.0.0</text>
+<line x1="210" y1="174" x2="210" y2="368" stroke="#6d7c84" stroke-width="4"/>
+<rect x="210" y="140" width="312" height="15" fill="#c8552e"/>
+<text x="530" y="153" font-family="Georgia,serif" font-size="13" fill="#173f52">risco 3/5 (médio)</text>
+<rect x="210" y="159" width="520" height="15" fill="#8a6b3f"/>
+<text x="738" y="172" font-family="Georgia,serif" font-size="13" fill="#173f52">~12 h</text>
+<text x="40" y="220" font-family="Georgia,serif" font-size="15" fill="#173f52">Prancha 2 · 18.0.0→19.0.0</text>
+<line x1="210" y1="238" x2="210" y2="368" stroke="#6d7c84" stroke-width="4"/>
+<rect x="210" y="204" width="312" height="15" fill="#c8552e"/>
+<text x="530" y="217" font-family="Georgia,serif" font-size="13" fill="#173f52">risco 3/5 (médio)</text>
+<rect x="210" y="223" width="433" height="15" fill="#8a6b3f"/>
+<text x="651" y="236" font-family="Georgia,serif" font-size="13" fill="#173f52">~10 h</text>
+<text x="40" y="284" font-family="Georgia,serif" font-size="15" fill="#173f52">Prancha 3 · 19.0.0→19.1.0</text>
+<line x1="210" y1="302" x2="210" y2="368" stroke="#6d7c84" stroke-width="4"/>
+<rect x="210" y="268" width="104" height="15" fill="#c8552e"/>
+<text x="322" y="281" font-family="Georgia,serif" font-size="13" fill="#173f52">risco 1/5 (baixo)</text>
+<rect x="210" y="287" width="87" height="15" fill="#8a6b3f"/>
+<text x="305" y="300" font-family="Georgia,serif" font-size="13" fill="#173f52">~2 h</text>
+<text x="40" y="448" font-family="Georgia,serif" font-size="13" fill="#dff2fa">ARA 710 · Migrador de Framework — uma major por prancha, sem pular o rio</text>
+</svg>
